@@ -1,0 +1,117 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+:root {
+  font-family: "Open Sans", sans-serif;
+  color: #1B1B1B;
+  font-size: 16px;
+}
+
+body {
+  background-color: #F5F4F0;
+}
+
+#page {
+  box-sizing: border-box;
+  margin: 4em 6em 2em 6em;
+}
+
+#about {
+  border-bottom: 2px solid #D9D9D9;
+  padding-bottom: 1em;
+}
+
+.emphasis {
+  color: #E1624F;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  margin-top:  2em;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.image {
+  align-items: center;
+  max-width: 1000px;
+}
+
+img {
+  border-radius: 28px;
+  margin-bottom: 2cqmin;
+  margin-top: 20px;
+}
+
+.legend {
+  color: #333333;
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  font-style: italic;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+ol+li {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+#destinations {
+  border-bottom: 2px solid #D9D9D9;
+  padding-bottom: 2em;
+}
+
+#destinations h2+p {
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+#destinations p+p {
+  margin-top: 20px;
+  font-weight: 700;
+}
+
+#destinations ul {
+  color: #0C51A7;
+  font-weight: 700;
+  margin-left: 30px;
+  list-style-type: disc;
+}
+
+.purple-li {
+  color: #591B98;
+}
+
+.pink-li {
+  color: #E5245E;
+}
+
+.orange-li {
+  color: #E95E10;
+}
+
+footer {
+  text-align: center;
+  margin-bottom: 2em;
+}
+
+footer img {
+  vertical-align: middle;
+}
